@@ -1,0 +1,5 @@
+.env
+/dags/.env
+.idea
+/.idea
+/venv
